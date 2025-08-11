@@ -1,0 +1,52 @@
+@use 'kit/variables' as *;
+@use 'kit/mixins' as *;
+
+.video-section {
+  background: url('../assets/girl_bg.png') no-repeat center center;
+  background-size: cover;
+  text-align: center;
+  padding: 40px 350px 60px;
+  color: white;
+
+  &__title {
+    font-family: $font-roboto;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 64px;
+  }
+
+  &__video {
+    border: 4px solid white;
+    border-radius: 4px;
+    margin: 50px 125px;
+    padding: 67px 0;
+
+    @include flex-center;
+
+    .video-section__play {
+      background: $primary-color;
+      border: none;
+      border-radius: 50%;
+      width: 140px;
+      height: 140px;
+      color: white;
+      cursor: pointer;
+      font-size: 50px;
+      transition: transform 0.3s;
+
+      &:hover {
+        transform: rotate(-90deg);
+      }
+    }
+  }
+
+  &__text {
+    width: 520px;
+    margin: 0 auto;
+    font-family: $font-sans;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 32px;
+    text-align: center;
+  }
+}

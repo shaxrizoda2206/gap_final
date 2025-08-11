@@ -1,0 +1,61 @@
+@use 'kit/variables' as *;
+
+.text-section {
+  padding: 90px 150px 60px;
+  text-align: center;
+
+  &__title {
+    width: 690px;
+    text-align: center;
+    margin: 0 auto;
+    font-size: 53px;
+    font-weight: 400;
+    line-height: 64px;
+    font-family: $font-roboto;
+    color: #464547;
+  }
+
+  &__subtitle {
+    line-height: 32px;
+    padding: 50px;
+    font-size: 24px;
+    color: #666;
+    text-align: center;
+    font-family: $font-poppins;
+  }
+
+  &__columns {
+    display: flex;
+    width: 100%;
+    gap: 80px;
+  }
+
+  &__text {
+    width: 45%;
+    text-align: left;
+    color: #666;
+    font-family: $font-sans;
+    font-size: 16px;
+    line-height: 22px;
+    font-weight: 400;
+  }
+
+  &__button {
+    margin: 50px 100px;
+    padding: 5px 20px;
+    background: $primary-color;
+    border: none;
+    border-radius: 18px;
+    text-transform: uppercase;
+    color: #111;
+    cursor: pointer;
+    transition: transform 0.3s;
+    font-family: $font-oswald;
+    font-size: 16px;
+    font-weight: 400;
+
+    &:hover {
+      transform: rotate(5deg);
+    }
+  }
+}

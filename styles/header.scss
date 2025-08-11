@@ -1,0 +1,114 @@
+@use 'kit/variables' as *;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  background: linear-gradient(87.49deg, #0C1011 21.11%, #080E0E 79.57%);
+  color: white;
+  padding: 10px 0 0 150px;
+
+  .nav {
+    width: 650px;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+
+    &__logo {
+      text-decoration: none;
+      color: white;
+      font-family: $font-sans;
+      font-weight: 600;
+      font-size: 20px;
+      line-height: 16px;
+      letter-spacing: 1px;
+    }
+
+    &__burger {
+      display: none;
+    }
+
+    &__menu {
+      display: flex;
+      gap: 1rem;
+      list-style: none;
+    }
+
+    &__link {
+      color: white;
+      text-decoration: none;
+      font-family: $font-sans;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 16px;
+      letter-spacing: 2px;
+
+      &:hover {
+        border-bottom: 2px solid white;
+      }
+
+      &--active {
+        color: $primary-color;
+        border-bottom: 2px solid $primary-color;
+      }
+    }
+  }
+
+  .hero {
+    padding: 50px 0 0 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-image: url('../assets/robot.png');
+    background-position: right 50px;
+    background-repeat: no-repeat;
+    background-size: auto 100%;
+
+    &__logo {
+      width: 195px;
+      margin-left: 50px;
+      transition: transform 1s ease;
+
+      &:hover {
+        animation: rotate-zoom 5s infinite linear;
+      }
+
+      @keyframes rotate-zoom {
+        0% {
+          transform: rotate(0deg) scale(1);
+        }
+
+        50% {
+          transform: rotate(180deg) scale(1.2);
+        }
+
+        100% {
+          transform: rotate(360deg) scale(1);
+        }
+      }
+    }
+
+    &__headline {
+      font-size: 65px;
+      font-family: $font-roboto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    &__text {
+      color: #e2e2e2;
+      max-width: 500px;
+      margin: 20px 0 100px -40px;
+      width: 440px;
+      font-size: 24px;
+      line-height: 32px;
+    }
+  }
+}

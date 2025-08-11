@@ -1,0 +1,85 @@
+@use 'kit/variables' as *;
+@use 'kit/mixins' as *;
+
+.footer {
+  background: #000;
+  text-align: center;
+  padding: 30px 150px 50px;
+  color: #ffffffb2;
+
+  @include flex;
+
+  &__container {
+    @include flex;
+
+    gap: 95px;
+  }
+
+  img {
+    width: 92px;
+    height: 92px;
+    color: white;
+  }
+
+  li {
+    list-style: none;
+  }
+
+  &__logo {
+    text-decoration: none;
+    color: white;
+    font-family: $font-sans;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 16px;
+    letter-spacing: 2px;
+  }
+
+  &__address {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-style: normal;
+    font-family: $font-sans;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    cursor: pointer;
+  }
+
+  &__mail {
+    color: #ffffffb2;
+    text-align: left;
+    text-decoration: none;
+  }
+
+  &__copyright {
+    font-size: 16px;
+    font-family: $font-sans;
+    line-height: 19px;
+    font-weight: 400;
+  }
+}
+
+.logo {
+  width: 195px;
+  transition: transform 1s ease;
+
+  &:hover {
+    animation: rotate-zoom 5s infinite linear;
+  }
+
+  @keyframes rotate-zoom {
+    0% {
+      transform: rotate(0deg) scale(1);
+    }
+
+    50% {
+      transform: rotate(180deg) scale(1.2);
+    }
+
+    100% {
+      transform: rotate(360deg) scale(1);
+    }
+  }
+}
